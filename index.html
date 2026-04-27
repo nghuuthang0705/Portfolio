@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio</title>
+
+  <!--
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!--
+    - #MAIN
+  -->
+
+  <main>
+
+    <!--
+      - #SIDEBAR
+    -->
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="./assets/images/my-avatar.jpg" alt="Nguyễn Thắng" width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Nguyễn Thắng">Nguyễn Thắng</h1>
+
+          <p class="title">An toàn thông tin</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+
+              <a href="mailto:nghuuthang0705@gmail.com" class="contact-link">nghuuthang0705@gmail.com</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Số điện thoại</p>
+
+              <a href="tel:+84966414924" class="contact-link">0966 414 924</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="calendar-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Ngày sinh</p>
+
+              <time datetime="2005-05-04">4 tháng 5, 2005</time>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Địa chỉ</p>
+
+              <address>Vĩnh Lộc, TP. Hồ Chí Minh</address>
+            </div>
+
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+          <li class="social-item">
+            <a href="https://www.linkedin.com/in/th%E1%BA%AFng-nguy%E1%BB%85n-536300406/" target="_blank" class="social-link">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://github.com/nghuuthang0705" target="_blank" class="social-link">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://drive.google.com/file/d/1d8JguRUYiV1jBdCvlJs6u0bB6JNmepZ3/view?usp=sharing" target="_blank" class="social-link">
+              <ion-icon name="document-text"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </aside>
+
+
+
+
+
+    <!--
+      - #main-content
+    -->
+
+    <div class="main-content">
+
+      <!--
+        - #NAVBAR
+      -->
+
+      <nav class="navbar">
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <button class="navbar-link active" data-nav-link data-section="about">Giới thiệu</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link data-section="resume">Học vấn</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link data-section="portfolio">Dự án</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link data-section="blog">Chứng chỉ</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link data-section="contact">Liên hệ</button>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+
+
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about  active" data-page="about">
+
+        <header>
+          <h2 class="h2 article-title">Về tôi</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            Tôi là sinh viên ngành An toàn thông tin, định hướng phát triển trong lĩnh vực Cyber Security.
+            Tôi có niềm đam mê với việc tìm hiểu các lỗ hổng bảo mật, phân tích rủi ro và bảo vệ hệ thống
+            trước các hình thức tấn công mạng ngày càng phức tạp.
+          </p>
+
+          <p>
+            Tôi luôn cố gắng học hỏi, thực hành và nâng cao kỹ năng thông qua các bài tập, dự án cá nhân
+            và tài liệu chuyên ngành. Mục tiêu của tôi là trở thành một chuyên gia bảo mật,
+            có khả năng xây dựng và đảm bảo an toàn cho các hệ thống thông tin trong thực tế.
+          </p>
+        </section>
+
+
+        <!--
+          - service
+        -->
+
+        <section class="service">
+
+          <h3 class="h3 service-title">Những gì tôi đang làm</h3>
+
+          <ul class="service-list">
+
+                        <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/shield-check.png" alt="mobile app icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">An toàn thông tin</h4>
+
+                <p class="service-item-text">
+                  Tìm hiểu và thực hành các phương pháp bảo vệ hệ thống, dữ liệu và người dùng trước các mối đe dọa trên mạng.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/lock-closed-outline.png" alt="camera icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Nghiên cứu bảo mật</h4>
+
+                <p class="service-item-text">
+                  Tìm hiểu lỗ hổng bảo mật cơ bản và nâng cao kỹ năng phân tích, đánh giá rủi ro trong hệ thống thông tin.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-design.svg
+                " alt="design icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Thiết kế web</h4>
+
+                <p class="service-item-text">
+                    Thiết kế giao diện website hiện đại, thân thiện với người dùng và dễ sử dụng.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Phát triển web</h4>
+
+                <p class="service-item-text">
+                  Xây dựng website với cấu trúc rõ ràng, tối ưu hiệu năng và dễ bảo trì.
+                </p>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+
+        <!--
+          - testimonials
+        -->
+
+        <section class="testimonials">
+
+          <h3 class="h3 testimonials-title">Các môn đã học</h3>
+
+          <ul class="testimonials-list has-scrollbar">
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/computer.png" alt="Mạng máy tính" width="60" data-testimonials-avatar>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Mạng máy tính</h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Tìm hiểu về mô hình mạng, các giao thức truyền thông và cách các thiết bị trong hệ thống mạng hoạt động
+                    và tương tác với nhau. Đồng thời, tôi đã thực hành cấu hình mạng cơ bản và hiểu được các nguyên lý
+                    vận hành của hệ thống mạng trong thực tế.
+                  </p>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/data-protection.png" alt="Bảo mật cơ sở dữ liệu" width="60" data-testimonials-avatar>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Bảo mật cơ sở dữ liệu</h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Nắm được các phương pháp bảo vệ dữ liệu như phân quyền truy cập, mã hóa và phòng chống các hình thức
+                    tấn công phổ biến như SQL Injection. Môn học giúp tôi hiểu rõ tầm quan trọng của việc đảm bảo an toàn
+                    dữ liệu trong các hệ thống thông tin.
+                  </p>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/ai.png  " alt="Trí tuệ nhân tạo" width="60" data-testimonials-avatar>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Trí tuệ nhân tạo</h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Tìm hiểu các khái niệm cơ bản trong trí tuệ nhân tạo như tìm kiếm, học máy và ứng dụng AI trong thực tế.
+                    Thông qua môn học, tôi đã bước đầu tiếp cận cách xây dựng mô hình và hiểu được vai trò của AI trong
+                    việc giải quyết các bài toán phức tạp.
+                  </p>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/analysis.png" alt="Thực hành nghề nghiệp" width="60" data-testimonials-avatar>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Phân tích và thiết kế Hệ thống thông tin</h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Tìm hiểu quy trình phân tích yêu cầu và thiết kế hệ thống thông tin. 
+                    Áp dụng các mô hình như UML, ERD để mô tả và xây dựng cấu trúc hệ thống. 
+                    Môn học giúp tôi rèn luyện tư duy phân tích, thiết kế và phát triển hệ thống 
+                    một cách logic và hiệu quả.
+                  </p>
+                </div>
+
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+
+        <!--
+          - testimonials modal
+        -->
+
+        <div class="modal-container" data-modal-container>
+
+          <div class="overlay" data-overlay></div>
+
+          <section class="testimonials-modal">
+
+            <button class="modal-close-btn" data-modal-close-btn>
+              <ion-icon name="close-outline"></ion-icon>
+            </button>
+
+            <div class="modal-img-wrapper">
+              <figure class="modal-avatar-box">
+                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
+              </figure>
+
+              <img src="./assets/images/icon-quote.svg" alt="quote icon">
+            </div>
+
+            <div class="modal-content">
+
+              <h4 class="h3 modal-title" data-modal-title>Trí tuệ nhân tạo</h4>
+
+              <time>Đã hoàn thành</time>
+
+              <div data-modal-text>
+                <p>
+                  Tìm hiểu các khái niệm cơ bản trong trí tuệ nhân tạo như tìm kiếm, học máy và ứng dụng AI trong thực tế.
+                    Thông qua môn học, tôi đã bước đầu tiếp cận cách xây dựng mô hình và hiểu được vai trò của AI trong
+                    việc giải quyết các bài toán phức tạp.
+                </p>
+              </div>
+
+            </div>
+
+          </section>
+
+        </div>
+
+
+        <!--
+          - clients
+        -->
+
+        <section class="clients">
+
+          <h3 class="h3 clients-title">Công nghệ đã sử dụng</h3>
+
+          <ul class="clients-list has-scrollbar">
+
+            <li class="clients-item">
+              <a href="https://github.com/" target="_blank">
+                <img src="./assets/images/logo-git-github.webp" alt="client logo" title="Git/Github">
+              </a>
+            </li>
+
+            <li class="clients-item">
+              <a href="https://www.linux.org/" target="_blank">
+                <img src="./assets/images/logo-linux-cli.webp" alt="client logo" title="Linux/CLI">
+              </a>
+            </li>
+
+            <li class="clients-item">
+              <a href="https://www.overleaf.com/" target="_blank">
+                <img src="./assets/images/logo-latex.png" alt="client logo" title="LaTeX">
+              </a>
+            </li>
+
+            <li class="clients-item">
+              <a href="https://www.atlassian.com/software/jira" target="_blank">
+                <img src="./assets/images/logo-jira.jpg" alt="client logo" title="Jira">
+              </a>
+            </li>
+
+            <li class="clients-item">
+              <a href="https://trello.com/vi" target="_blank">
+                <img src="./assets/images/logo-trello.webp" alt="client logo" title="Trello">
+              </a>
+            </li>
+
+            <li class="clients-item">
+              <a href="https://python-docx.readthedocs.io/en/latest/" target="_blank">
+                <img src="./assets/images/logo-python-docx.png" alt="client logo" title="Python-Docx">
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #RESUME
+      -->
+
+      <article class="resume" data-page="resume">
+
+        <header>
+          <h2 class="h2 article-title">Học vấn</h2>
+        </header>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Học vấn</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Đại học Sư phạm TP.HCM</h4>
+
+              <span>2023 — Hiện tại</span>
+
+              <p class="timeline-text">
+                Sinh viên ngành Công nghệ thông tin thông tin. Đang theo học các kiến thức nền tảng và chuyên sâu
+                về bảo mật hệ thống, mạng máy tính và phát triển ứng dụng.
+                Mục tiêu hướng đến trở thành chuyên gia trong lĩnh vực Cyber Security.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">THPT Tây Thạnh - TP.HCM</h4>
+
+              <span>2020 — 2023</span>
+
+              <p class="timeline-text">
+                Hoàn thành chương trình trung học phổ thông, xây dựng nền tảng kiến thức cơ bản
+                và định hướng theo lĩnh vực công nghệ thông tin
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">THCS Huỳnh Văn Nghệ - TP.HCM</h4>
+
+              <span>2016 — 2020</span>
+
+              <p class="timeline-text">
+                Hoàn thành chương trình trung học cơ sở, phát triển nền tảng học tập và kỹ năng cơ bản.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Quá trình học tập</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Năm 1 - Năm 2: Nền tảng & định hướng</h4>
+
+              <span>2023 — 2025</span>
+
+              <p class="timeline-text">
+                Làm quen với các kiến thức nền tảng như lập trình, cấu trúc dữ liệu và mạng máy tính.
+                Đồng thời tiếp cận các môn chuyên ngành như Trí tuệ nhân tạo, Bảo mật cơ sở dữ liệu
+                và Phân tích thiết kế hệ thống, từ đó định hướng theo lĩnh vực An toàn thông tin.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Năm 3: Thực hành & phát triển kỹ năng</h4>
+
+              <span>2025 — 2026</span>
+
+              <p class="timeline-text">
+                Tập trung áp dụng kiến thức vào các bài tập lớn và dự án thực tế.
+                Rèn luyện kỹ năng phân tích hệ thống, xây dựng giải pháp và làm việc nhóm,
+                đồng thời nâng cao hiểu biết về bảo mật và hệ thống mạng.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Năm 4: Hoàn thiện & định hướng nghề nghiệp</h4>
+
+              <span>2026 — 2027</span>
+
+              <p class="timeline-text">
+                Hoàn thiện kiến thức chuyên ngành, tập trung vào định hướng nghề nghiệp
+                trong lĩnh vực An toàn thông tin. Chuẩn bị kỹ năng và kiến thức cần thiết
+                để tham gia vào môi trường làm việc thực tế sau khi tốt nghiệp.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="skill">
+
+          <h3 class="h3 skills-title">Kỹ năng</h3>
+
+          <ul class="skills-list content-card">
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Networking</h5>
+                <data value="75">75%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 75%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Security Fundamentals</h5>
+                <data value="70">70%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 70%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Vulnerability Analysis</h5>
+                <data value="65">65%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 65%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Web Development (HTML, CSS, JS)</h5>
+                <data value="80">80%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 80%;"></div>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+        <section class="skill">
+
+          <h3 class="h3 skills-title" style="margin-top: 25px;">Ngôn ngữ lập trình</h3>
+
+          <ul class="skills-list content-card">
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Python</h5>
+                <data value="75">75%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 75%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">C++</h5>
+                <data value="70">70%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 70%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">C#</h5>
+                <data value="65">65%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 65%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">SQL</h5>
+                <data value="70">70%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 70%;"></div>
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #PORTFOLIO
+      -->
+
+      <article class="portfolio" data-page="portfolio">
+
+        <header>
+          <h2 class="h2 article-title">Dự án</h2>
+        </header>
+
+        <section class="projects">
+
+          <ul class="filter-list">
+
+            <li class="filter-item">
+              <button class="active" data-filter-btn>All</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Web design</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Applications</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Web development</button>
+            </li>
+
+          </ul>
+
+          <div class="filter-select-box">
+
+            <button class="filter-select" data-select>
+
+              <div class="select-value" data-selecct-value>Select category</div>
+
+              <div class="select-icon">
+                <ion-icon name="chevron-down"></ion-icon>
+              </div>
+
+            </button>
+
+            <ul class="select-list">
+
+              <li class="select-item">
+                <button data-select-item>All</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Web design</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Applications</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Web development</button>
+              </li>
+
+            </ul>
+
+          </div>
+
+          <ul class="project-list">
+
+            <li class="project-item  active" data-filter-item data-category="web design">
+              <a href="#">
+
+                <figure class="project-img">
+                  <!-- <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div> -->
+
+                  <img src="./assets/images/project-1.png" alt="car-sales" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Website bán ô tô</h3>
+
+                <p class="project-category">Web design</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="web development">
+              <a href="#">
+
+                <figure class="project-img">
+                  <!-- <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div> -->
+
+                  <img src="./assets/images/project-2.png" alt="student-management" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Website Quản lý sinh viên</h3>
+
+                <p class="project-category">Web development</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="web development">
+              <a href="#">
+
+                <figure class="project-img">
+                  <!-- <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div> -->
+
+                  <img src="./assets/images/project-3.png" alt="football-field-management" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Website Quản lý sân bóng</h3>
+
+                <p class="project-category">Web development </p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="applications">
+              <a href="#">
+
+                <figure class="project-img">
+                  <!-- <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div> -->
+
+                  <img src="./assets/images/project-4.png" alt="coffee-shop-management" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Phần mềm quản lý quán Coffee</h3>
+
+                <p class="project-category">Applications</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="web development">
+              <a href="#">
+
+                <figure class="project-img">
+                  <!-- <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div> -->
+
+                  <img src="./assets/images/project-5.png" alt="food delivery" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Website Giao đồ ăn</h3>
+
+                <p class="project-category">Web development</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="applications">
+              <a href="#">
+
+                <figure class="project-img">
+                  <!-- <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div> -->
+
+                  <img src="./assets/images/project-6.png" alt="human-resource-management" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Phần mềm Quản lý nhân sự</h3>
+
+                <p class="project-category">Applications</p>
+
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #BLOG
+      -->
+
+      <article class="blog" data-page="blog">
+
+        <header>
+          <h2 class="h2 article-title">Chứng chỉ</h2>
+        </header>
+
+        <section class="blog-posts">
+
+          <ul class="blog-posts-list">
+
+            <li class="blog-post-item">
+              <a href="https://drive.google.com/file/d/11hmxHWxwms5hlvBDUDsFJJTo5rE_8SFe/view?usp=sharing" target="_blank">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/certificate-1.png" alt="Mendix Rapid Developer" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Mendix Academy</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2026-04-15">15 tháng 4, 2026</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Mendix Rapid Developer</h3>
+
+                  <p class="blog-text">
+                    Chứng chỉ xác nhận khả năng sử dụng nền tảng low-code Mendix để phát triển ứng dụng web. 
+                    Thành thạo các thao tác xây dựng giao diện, xử lý logic và triển khai ứng dụng, 
+                    đồng thời hiểu được quy trình phát triển phần mềm hiện đại.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="https://drive.google.com/file/d/1ES99boDJ_DUN1agLqlK4DojrVCxURKve/view?usp=sharing" target="_blank">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/certificate-2.png" alt="Advent Of Cyber 2022" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Try Hack Me</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2026-04-14">14 tháng 4, 2026</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Advent Of Cyber 2022</h3>
+
+                  <p class="blog-text">
+                    Hoàn thành chương trình Advent of Cyber 2022, làm quen với các khái niệm cơ bản trong an toàn thông tin 
+                    như phân tích log, nhận diện tấn công và bảo vệ hệ thống. Đây là bước khởi đầu giúp tôi tiếp cận lĩnh vực 
+                    Cyber Security một cách thực tế và trực quan.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="https://drive.google.com/file/d/1mf4U0FHf8it4Oim3gxS6XNhpaOZeKA3y/view?usp=sharing" target="_blank">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/certificate-3.png" alt="Advent Of Cyber 2023" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Try Hack Me</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2026-04-14">14 tháng 4, 2026</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Advent Of Cyber 2023</h3>
+
+                  <p class="blog-text">
+                    Tham gia Advent of Cyber 2023 với các thử thách nâng cao về phân tích lỗ hổng, bảo mật web và xử lý sự cố. 
+                    Qua đó, tôi cải thiện kỹ năng phân tích và hiểu rõ hơn về các kỹ thuật tấn công cũng như phương pháp phòng chống.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="https://drive.google.com/file/d/1l3nGkbaGFXmCgQLPtfmSK_Apae-v0Cu-/view?usp=sharing" target="_blank">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/certificate-4.png" alt="Advent Of Cyber 2024" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Try Hack Me</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2026-04-14">14 tháng 4, 2026</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Advent Of Cyber 2024</h3>
+
+                  <p class="blog-text">
+                    Hoàn thành Advent of Cyber 2024 với nhiều bài lab thực hành liên quan đến hệ thống, mạng và bảo mật ứng dụng. 
+                    Chương trình giúp tôi rèn luyện tư duy giải quyết vấn đề và nâng cao khả năng áp dụng kiến thức vào tình huống thực tế.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="https://drive.google.com/file/d/1qys82rvQNfTEoYyAX74aDmaVE-aHAU1o/view?usp=sharing" target="_blank">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/certificate-5.png" alt="Advent Of Cyber 2025" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Try Hack Me</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2026-04-14">14 tháng 4, 2026</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Advent Of Cyber 2025</h3>
+
+                  <p class="blog-text">
+                    Tiếp tục tham gia Advent of Cyber 2025, tập trung vào các kỹ thuật bảo mật hiện đại và mô phỏng các tình huống tấn công thực tế. 
+                    Qua đó, tôi củng cố kiến thức chuyên ngành và định hướng phát triển sâu hơn trong lĩnh vực An toàn thông tin.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="https://drive.google.com/file/d/1fmjlgGyEE8SU9onkYsSVCoeakcK8LT0y/view?usp=sharing" target="_blank">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/certificate-6.png" alt="Cisco Networking Basics" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Cisco Networking Academy</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2026-04-14">14 tháng 4, 2026</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Cisco Networking Basics</h3>
+
+                  <p class="blog-text">
+                    Hoàn thành chứng chỉ Cisco Networking Basics, trang bị kiến thức nền tảng về mạng máy tính 
+                    bao gồm mô hình OSI, TCP/IP, địa chỉ IP và các thiết bị mạng. 
+                    Qua đó, tôi hiểu được cách thiết kế, cấu hình và vận hành hệ thống mạng cơ bản, 
+                    tạo nền tảng cho việc học sâu hơn trong lĩnh vực An toàn thông tin.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #CONTACT
+      -->
+
+      <article class="contact" data-page="contact">
+
+        <header>
+          <h2 class="h2 article-title">Liên hệ</h2>
+        </header>
+
+        <section class="mapbox" data-mapbox>
+          <figure>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d979.9142611954906!2d106.68307081455775!3d10.760892559367008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f1b91dddf0b%3A0x1ab004c91f448812!2zVHLGsOG7nW5nIMSQ4bqhaSBo4buNYyBTxrAgcGjhuqFtIFRow6BuaCBwaOG7kSBI4buTIENow60gTWluaA!5e0!3m2!1svi!2s!4v1777295129026!5m2!1svi!2s" 
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </figure>
+        </section>
+
+        <section class="contact-form">
+
+          <h3 class="h3 form-title">Mẫu liên hệ</h3>
+
+          <form action="#" class="form" data-form>
+
+            <div class="input-wrapper">
+              <input type="text" name="fullname" class="form-input" placeholder="Họ và tên" required data-form-input>
+
+              <input type="email" name="email" class="form-input" placeholder="Địa chỉ email" required data-form-input>
+            </div>
+
+            <textarea name="message" class="form-input" placeholder="Nội dung tin nhắn" required data-form-input></textarea>
+
+            <button class="form-btn" type="submit" data-form-btn>
+              <ion-icon name="paper-plane"></ion-icon>
+              <span>Gửi</span>
+            </button>
+
+          </form>
+
+        </section>
+
+      </article>
+
+    </div>
+
+  </main>
+
+
+
+
+
+
+  <!--
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
